@@ -1,0 +1,7 @@
+name: ara4449
+version: 1.0.0
+description: ARA 4449 Curator Book Club reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
